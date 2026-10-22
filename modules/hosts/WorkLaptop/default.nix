@@ -14,7 +14,7 @@
 			unfree
 			extra
 			starship
-			niri
+			workLaptopNiri
 		];
 	};
 }

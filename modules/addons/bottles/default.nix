@@ -3,8 +3,8 @@
   moduleWithSystem,
   ...
 }: {
-  flake.nixosModules.bottles = moduleWithSystem ({pkgs, ...}: {
-    environment.systemPackages = with pkgs; [
+  flake.nixosModules.bottles = moduleWithSystem ({unstPkgs, ...}: {
+    environment.systemPackages = with unstPkgs; [
       (bottles.override {
         removeWarningPopup = true;
       })

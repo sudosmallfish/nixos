@@ -14,34 +14,58 @@
     packages.myNiri = inputs.wrappers.wrappers.niri.wrap {
       inherit pkgs;
       settings = {
+        window-rule = {
+          geometry-corner-radius = 12;
+          clip-to-geometry = true;
+        };
+
         spawn-at-startup = [
           (lib.getExe self'.packages.myNoctalia)
 	      ];
+
         input = {
-          focus-follows-mouse = _: {};
+          focus-follows-mouse = _: {
+            props = {
+              max-scroll-amount = "0%";
+            };
+          };
           keyboard = {
             numlock = true;
             xkb.layout = "us";
             xkb.variant = "dvp";
           };
         };
+
         gestures.hot-corners = {
           off = _: { };
         };
-        layout.gaps = 5;
         prefer-no-csd = true;
+        cursor.hide-when-typing = _: {};
+
         outputs = {
           "DP-3" = {
             mode = "2560x1440@300.002";
+            focus-at-startup = _: {};
+            layout = {
+              struts = {
+                right = 24;
+                left = 24;
+              };
+            };
           };
           "HDMI-A-1" = {
             mode = "1920x1080@60.000";
             transform = "90";
             layout = {
               default-column-width = [ { proportion = 1.0; } ];
+              struts = {
+                right = 12;
+                left = 12;
+              };
             };
           };
         };
+
         layout = { 
           preset-window-heights = [
             { proportion = 0.33333; }
@@ -52,11 +76,22 @@
             { proportion = 0.33333; }
             { proportion = 0.5; }
             { proportion = 0.66667; }
+            { proportion = 1.0; }
           ];
+          gaps = 10;
           focus-ring = {
-            active-color = "#931a7a";
+          # active-color = "#931a7a";
+            off = _: {};
+          };
+          border = {
+            on = _: {};
+            width = 2;
+            active-color = "#8D1FCF";
+            inactive-color = "#4EB7FB";
+            urgent-color = "#F2B964";
           };
         };
+
         binds = {
           "Mod+S".spawn-sh = "${lib.getExe self'.packages.myNoctalia} ipc call launcher toggle";
 	        "Mod+Return".spawn-sh = lib.getExe self'.packages.kitty;
@@ -65,11 +100,16 @@
           "Mod+M".spawn-sh = "spotify";
           "Mod+C".spawn-sh = "qalculate-qt";
           "Mod+G".spawn-sh = "steam";
+          "Mod+V".spawn-sh = "discord";
 	        "Mod+Q".close-window = _:{};
           "Mod+D".focus-column-left = _: {};
           "Mod+N".focus-column-right = _: {};
           "Mod+Ctrl+D".move-column-left = _: {};
           "Mod+Ctrl+N".move-column-right = _: {};
+          "Mod+Ctrl+Shift+D".move-column-to-monitor-left = _: {};
+          "Mod+Ctrl+Shift+N".move-column-to-monitor-right = _: {};
+          "Mod+Ctrl+Shift+H".move-column-to-workspace-down = _: {};
+          "Mod+Ctrl+Shift+T".move-column-to-workspace-up = _: {};
           "Mod+Shift+N".focus-monitor-right = _: {};
           "Mod+Shift+D".focus-monitor-left = _: {};
           "Mod+T".focus-workspace-up = _: {};

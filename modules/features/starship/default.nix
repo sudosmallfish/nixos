@@ -8,7 +8,7 @@
 
     programs.starship = {
       enable = true;
-      presets = [ "nerd-font-symbols" "catppuccin-powerline" ];
+      presets = [ "nerd-font-symbols" "bracketed-segments" ];
     };
   });
 }

@@ -16,6 +16,7 @@
       cava
       kurve
       htop
+      btop
       mpv
       qalculate-qt
       gparted-full

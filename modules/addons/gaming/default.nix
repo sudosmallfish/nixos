@@ -17,6 +17,8 @@
       prismlauncher
       olympus
       r2modman
+      gamemode
+      gamescope
     ]; 
   });
 }

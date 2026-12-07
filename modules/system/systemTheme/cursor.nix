@@ -18,7 +18,7 @@
 
     environment.variables = {
       XCURSOR_THEME = "Bibata-Modern-Ice";
-      XCURSOR_SIZE = "20";
+      XCURSOR_SIZE = "8";
     };
 
     programs.dconf.profiles.user.databases = [

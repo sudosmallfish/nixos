@@ -16,7 +16,7 @@
         grub = {
           enable = true;
 			    device = "nodev";
-			    useOSProber = false;
+			    useOSProber = true;
 			    efiSupport = true;
         };      
       };
@@ -31,7 +31,7 @@
         ];
       };
 
-      kernelPackages = pkgs.linuxPackages_7_2;
+      kernelPackages = pkgs.linuxPackages_latest;
 
     };
   };

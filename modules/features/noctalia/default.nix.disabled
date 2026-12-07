@@ -1,6 +1,6 @@
 { self, inputs, ... }: {
   perSystem = {pkgs, ... }: {
-    packages.myNoctalia = inputs.wrappers.wrappers.noctalia-shell.wrap {
+    packages.myNoctalia = inputs.wrappers.wrappers.noctalia.wrap {
       inherit pkgs;
       #settings =
 

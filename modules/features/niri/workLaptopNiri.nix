@@ -2,7 +2,7 @@
   flake.nixosModules.workLaptopNiri = { pkgs, lib, ... }: {
     programs.niri = {
       enable = true;
-      package = self.packages.${pkgs.stdenv.hostPlatform.system}.myNiri;
+      package = self.packages.${pkgs.stdenv.hostPlatform.system}.workNiri;
     };
     environment.systemPackages = with pkgs; [ 
       xwayland-satellite # xwayland support
@@ -11,7 +11,7 @@
 
   perSystem = { pkgs, lib, self', ... }: {
 		
-    packages.myNiri = inputs.wrappers.wrappers.niri.wrap {
+    packages.workNiri = inputs.wrappers.wrappers.niri.wrap {
       inherit pkgs;
       settings = {
         window-rule = {

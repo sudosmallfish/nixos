@@ -10,7 +10,7 @@
   };
 
   perSystem = { pkgs, lib, self', ... }: {
-		
+
     packages.myNiri = inputs.wrappers.wrappers.niri.wrap {
       inherit pkgs;
       settings = {
@@ -20,7 +20,9 @@
         };
 
         spawn-at-startup = [
-          (lib.getExe self'.packages.myNoctalia)
+          #(lib.getExe self'.packages.myNoctalia)
+          "noctalia"
+          "obsidian"
 	      ];
 
         input = {
@@ -47,6 +49,8 @@
             mode = "2560x1440@300.002";
             focus-at-startup = _: {};
             layout = {
+              default-column-width = [ { proportion = 0.80; } ];
+              center-focused-column = "on-overflow";
               struts = {
                 right = 24;
                 left = 24;
@@ -54,8 +58,13 @@
             };
           };
           "HDMI-A-1" = {
-            mode = "1920x1080@60.000";
             transform = "90";
+            position = _: {
+              props = {
+                x = -2560;
+                y = -320;
+              };
+            };
             layout = {
               default-column-width = [ { proportion = 1.0; } ];
               struts = {
@@ -67,16 +76,9 @@
         };
 
         layout = { 
-          preset-window-heights = [
-            { proportion = 0.33333; }
-            { proportion = 0.66667; }
-            { proportion = 1.0; }
-          ];
           preset-column-widths = [
-            { proportion = 0.33333; }
+            { proportion = 0.80; }
             { proportion = 0.5; }
-            { proportion = 0.66667; }
-            { proportion = 1.0; }
           ];
           gaps = 10;
           focus-ring = {
@@ -93,14 +95,15 @@
         };
 
         binds = {
-          "Mod+S".spawn-sh = "${lib.getExe self'.packages.myNoctalia} ipc call launcher toggle";
+          #"Mod+S".spawn-sh = "${lib.getExe self'.packages.myNoctalia} ipc panel-toggle launcher";
+          "Mod+S".spawn-sh = "noctalia msg panel-toggle launcher";
 	        "Mod+Return".spawn-sh = lib.getExe self'.packages.kitty;
           "Mod+B".spawn-sh = "librewolf";
           "Mod+K".spawn-sh = "keepassxc";
           "Mod+M".spawn-sh = "spotify";
           "Mod+C".spawn-sh = "qalculate-qt";
           "Mod+G".spawn-sh = "steam";
-          "Mod+V".spawn-sh = "discord";
+          "Mod+V".spawn-sh = "vesktop";
 	        "Mod+Q".close-window = _:{};
           "Mod+D".focus-column-left = _: {};
           "Mod+N".focus-column-right = _: {};
@@ -117,7 +120,7 @@
           "Mod+Shift+F".fullscreen-window = _: {};
           "Mod+F".maximize-column = _: {};
           "Mod+R".switch-preset-column-width = _: {};
-          "Mod+Shift+R".switch-preset-window-height = _: {};
+          "Mod+Shift+R".switch-preset-column-width-back = _: {};
           "Mod+WheelScrollDown".focus-column-right = _: {};
           "Mod+WheelScrollUp".focus-column-left = _: {};
           "XF86AudioPrev".spawn = [ "playerctl" "previous" ];

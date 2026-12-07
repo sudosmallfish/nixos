@@ -17,7 +17,6 @@
 
     services.pulseaudio.enable = false;
     security.rtkit.enable = true;
-    nixpkgs.config.pulseaudio = true;
 
     services.pipewire = {
       enable = true;

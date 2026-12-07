@@ -29,6 +29,7 @@
 			sddm-astronaut
 			brave
 			foliate
+			vesktop
 			transmission_4
 			transmission_4-qt
 			(pkgs.spotify-spotx.override {
@@ -43,6 +44,7 @@
 			browsed.enable = true;
 		};
 
+		services.xserver.enable = true;
 		services.displayManager.sddm = {
 			enable = true;
 			autoNumlock = true;
@@ -50,13 +52,16 @@
 			extraPackages = [ pkgs.sddm-astronaut ];
 		};
 
+		programs.noctalia.enable = true;
+
 		console.useXkbConfig = true;
 		services.xserver.xkb = {
 		  layout = "us";
 		  variant = "dvp";
 		};
 
-		services.desktopManager.plasma6.enable = true;
+		services.desktopManager.plasma6.enable = false;
+		programs.dux-shell.excludePackages = "cava";
 
 		imports = modules;
 		users.users.reece = {

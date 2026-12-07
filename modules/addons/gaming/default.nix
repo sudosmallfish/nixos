@@ -5,7 +5,6 @@
 }: {
   flake.nixosModules.gaming = moduleWithSystem ({ 
     pkgs,
-    unfreePkgs,
     ... 
   }: {...}: let
     modules = with self.nixosModules; [
@@ -15,6 +14,8 @@
     imports = modules;
     environment.systemPackages = with pkgs; [
       prismlauncher
+      deadlock-mod-manager
+      vesktop
       olympus
       r2modman
       gamemode

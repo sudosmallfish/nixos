@@ -57,7 +57,6 @@
 			packages = with pkgs; [
 				keepassxc
 				vscodium
-				vesktop	
 				wireless-regdb
 				iw
 			];

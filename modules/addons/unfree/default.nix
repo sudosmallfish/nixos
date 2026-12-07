@@ -14,7 +14,6 @@
     environment.systemPackages = [
       unfreePkgs.obsidian
       unfreePkgs.discord
-      unstPkgs.deadlock-mod-manager
     ]; 
   });
 }

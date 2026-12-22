@@ -48,6 +48,12 @@
           "DP-3" = {
             mode = "2560x1440@300.002";
             focus-at-startup = _: {};
+            position = _: {
+              props = {
+                x = 0;
+                y = 0;
+              };
+            };
             layout = {
               default-column-width = [ { proportion = 0.80; } ];
               center-focused-column = "on-overflow";
@@ -61,11 +67,27 @@
             transform = "90";
             position = _: {
               props = {
-                x = -2560;
-                y = -320;
+                x = -1200;
+                y = -240;
               };
             };
             layout = {
+              default-column-width = [ { proportion = 1.0; } ];
+              struts = {
+                right = 12;
+                left = 12;
+              };
+            };
+          };
+          "DP-1" = {
+            transform = "90";
+            position = _: {
+              props = {
+                x = 2560;
+                y = -180;
+              };
+            };
+              layout = {
               default-column-width = [ { proportion = 1.0; } ];
               struts = {
                 right = 12;

@@ -29,7 +29,6 @@
 			sddm-astronaut
 			brave
 			foliate
-			vesktop
 			transmission_4
 			transmission_4-qt
 			(pkgs.spotify-spotx.override {

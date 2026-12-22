@@ -126,11 +126,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796345251,
-        "narHash": "sha256-uW+OtV7QOlT3lmf2Xz5+PHOG1kE0CfBT8w1fg8rACSI=",
+        "lastModified": 1797829393,
+        "narHash": "sha256-S1AsH5c3DQ6MTCkF6VePAXRn0fDFB5+YDQF6OhCKKh4=",
         "owner": "Infinidoge",
         "repo": "nix-minecraft",
-        "rev": "fcb84e73ad9601b13be72a1f0c47b72306b6de29",
+        "rev": "ff5bf8caeb04d127c89c1a3c1bf341606ae146cd",
         "type": "github"
       },
       "original": {
@@ -187,11 +187,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796288735,
-        "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
+        "lastModified": 1797808816,
+        "narHash": "sha256-vJFigjmXHH8iHNqF5rExgZeRZktXNgyxaGLo+jFnY28=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
+        "rev": "1fbe61b5b2777efca71359c92e61e1a638760997",
         "type": "github"
       },
       "original": {
@@ -203,11 +203,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1795371335,
-        "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
+        "lastModified": 1796739320,
+        "narHash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
         "type": "github"
       },
       "original": {
@@ -219,11 +219,11 @@
     },
     "nixunst": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
@@ -243,11 +243,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1796364773,
-        "narHash": "sha256-ZT2qiDyeAJYPVyVlr1leUHzWVR4K4xNomUpEoDqKxEQ=",
+        "lastModified": 1796735694,
+        "narHash": "sha256-pQWRckUZF5ICm0+sziNkIyqUnZER1F2QF52mCO/O2TU=",
         "owner": "kuokuo123",
         "repo": "otter-launcher",
-        "rev": "be3a03ede5e25622fe07c6c9b7ba8782c0df27cb",
+        "rev": "c4854a4eb299a466d5a86848845213516ca6c98c",
         "type": "github"
       },
       "original": {
@@ -272,11 +272,11 @@
     "spotx-bash": {
       "flake": false,
       "locked": {
-        "lastModified": 1796336286,
-        "narHash": "sha256-lQYVIu2s2nDnG/EyvrrvCPw6h/I0mJAP8q6SuqH0uUQ=",
+        "lastModified": 1797627482,
+        "narHash": "sha256-TGnhbr1aaL3Vod0oqTSMYmdsYMC8XBFh6glYJHnRRng=",
         "owner": "SpotX-Official",
         "repo": "SpotX-Bash",
-        "rev": "f0d12b1a0904ca026e283505e4fb6428748d70be",
+        "rev": "99318c57109d52b75577ac16986f161c49719d9e",
         "type": "github"
       },
       "original": {
@@ -294,11 +294,11 @@
         "spotx-bash": "spotx-bash"
       },
       "locked": {
-        "lastModified": 1796371195,
-        "narHash": "sha256-eSSxfrZhE4L9WaYeMxOoIWTqqcAzwqkL2Vf8XQjCGlY=",
+        "lastModified": 1797631378,
+        "narHash": "sha256-NmNrk5/+VMI6Hhc9+6tiN7K2HqHdWVOsqiuYM194dA0=",
         "owner": "SpotX-Official",
         "repo": "SpotX-Nix",
-        "rev": "95cae694e7514885f22d8bd7d8f68777643853e5",
+        "rev": "95a72692797819598f2b0fac751ed969671284ee",
         "type": "github"
       },
       "original": {
@@ -379,11 +379,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796137493,
-        "narHash": "sha256-pXv3E8ei4Hsd1l3NottmyyRiLNwCrBXjzN39jmhu2Ms=",
+        "lastModified": 1797338853,
+        "narHash": "sha256-jWY3qgeVmPD37M263jTyQ5uQy+YU4+sWy8lB3MHtqfI=",
         "owner": "BirdeeHub",
         "repo": "nix-wrapper-modules",
-        "rev": "435c4e34a9408a7d07dc9704f92ebea82b17862f",
+        "rev": "fc3e6579bb446e6bbdc8f0f11aea149e350fe8f6",
         "type": "github"
       },
       "original": {

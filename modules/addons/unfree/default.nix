@@ -14,6 +14,7 @@
     environment.systemPackages = [
       unfreePkgs.obsidian
       unfreePkgs.discord
+      unfreePkgs.grayjay
     ]; 
   });
 }

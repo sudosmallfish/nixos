@@ -11,6 +11,7 @@
     services.flatpak.enable = true;
 
     environment.systemPackages = with pkgs; [
+      woeusb-ng
       fastfetch
       cava
       kurve

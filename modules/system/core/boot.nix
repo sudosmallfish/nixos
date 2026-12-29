@@ -10,7 +10,7 @@
   }: {
     boot = {
       loader = {
-        timeout = 5;
+        timeout = 0;
         efi.efiSysMountPoint = "/boot";
         efi.canTouchEfiVariables = true;
         grub = {
@@ -30,6 +30,14 @@
           })
         ];
       };
+
+      consoleLogLevel = 3;
+      kernelParams = [
+        "quiet"
+        "rd.udev.log_level=3"
+        "rd.systemd.show_status=auto"
+      ];
+
 
       kernelPackages = pkgs.linuxPackages_latest;
 
